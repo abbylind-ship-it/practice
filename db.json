@@ -1,0 +1,395 @@
+{
+    "recipes":  [
+                    {
+                        "id":  "1",
+                        "title":  "Calentado paisa con huevo frito",
+                        "category":  "Desayuno",
+                        "difficulty":  "Fácil",
+                        "prepTime":  20,
+                        "servings":  2,
+                        "description":  "Mezcla clásica de frijoles rojos y arroz blanco salteados con hogao casero, acompañada de huevo frito, arepa asada y tajadas de plátano maduro.",
+                        "ingredients":  [
+                                            {
+                                                "name":  "Frijoles cocidos con su caldo",
+                                                "quantity":  "1 taza"
+                                            },
+                                            {
+                                                "name":  "Arroz blanco cocido",
+                                                "quantity":  "1 taza"
+                                            },
+                                            {
+                                                "name":  "Hogao de tomate y cebolla larga",
+                                                "quantity":  "4 cucharadas"
+                                            },
+                                            {
+                                                "name":  "Huevos",
+                                                "quantity":  "2 unidades"
+                                            },
+                                            {
+                                                "name":  "Arepas blancas",
+                                                "quantity":  "2 unidades"
+                                            }
+                                        ],
+                        "steps":  [
+                                      "Calienta el hogao en un sartén amplio y agrega los frijoles junto con el arroz.",
+                                      "Mezcla a fuego medio durante 5 minutos hasta que absorba el sabor y quede jugoso.",
+                                      "Fríe los huevos en otro sartén dejando la yema tierna.",
+                                      "Sirve el calentado con el huevo encima y acompaña con arepa caliente."
+                                  ],
+                        "favorite":  true,
+                        "createdAt":  "2026-11-30T07:10:00.000Z",
+                        "author":  {
+                                       "name":  "Mateo Giraldo",
+                                       "bio":  "Amante de los desayunos tradicionales colombianos.",
+                                       "email":  "mateo.giraldo@example.com"
+                                   }
+                    },
+                    {
+                        "id":  "2",
+                        "title":  "Sancocho de gallina criolla",
+                        "category":  "Almuerzo",
+                        "difficulty":  "Difícil",
+                        "prepTime":  150,
+                        "servings":  8,
+                        "description":  "Sopa sustanciosa cocinada a fuego lento con gallina criolla, mazorca tierna, yuca harinosa, plátano verde y papa sabanera, aromatizada con cilantro fresco y cebolla larga.",
+                        "ingredients":  [
+                                            {
+                                                "name":  "Gallina criolla desprezada",
+                                                "quantity":  "1.5 kg"
+                                            },
+                                            {
+                                                "name":  "Plátano verde",
+                                                "quantity":  "3 unidades"
+                                            },
+                                            {
+                                                "name":  "Yuca pelada",
+                                                "quantity":  "500 g"
+                                            },
+                                            {
+                                                "name":  "Mazorca tierna en trozos",
+                                                "quantity":  "3 unidades"
+                                            },
+                                            {
+                                                "name":  "Cilantro y cebolla larga picada",
+                                                "quantity":  "1 manojo"
+                                            }
+                                        ],
+                        "steps":  [
+                                      "Hierve las presas de gallina en una olla grande con agua, ajo machacado y tallos de cebolla durante 60 minutos.",
+                                      "Añade el plátano verde partido con la mano y las mazorcas, cocinando 25 minutos más.",
+                                      "Incorpora la yuca, la papa y sal al gusto hasta que todos los tubérculos estén blandos.",
+                                      "Finaliza con cilantro fresco picado y sirve acompañado de arroz blanco y aguacate."
+                                  ],
+                        "favorite":  true,
+                        "createdAt":  "2026-11-30T07:15:00.000Z",
+                        "author":  {
+                                       "name":  "Doña Gloria",
+                                       "bio":  "Cocinera tradicional de fin de semana.",
+                                       "email":  "gloria.cocina@example.com"
+                                   }
+                    },
+                    {
+                        "id":  "3",
+                        "title":  "Ceviche de camarón cartagenero",
+                        "category":  "Almuerzo",
+                        "difficulty":  "Fácil",
+                        "prepTime":  25,
+                        "servings":  4,
+                        "description":  "Camarones frescos marinados en jugo de limón con cebolla roja y salsa rosada.",
+                        "ingredients":  [
+                                            {
+                                                "name":  "Camarones precocidos limpios",
+                                                "quantity":  "500 g"
+                                            },
+                                            {
+                                                "name":  "Cebolla roja en julianas finas",
+                                                "quantity":  "1 unidad"
+                                            },
+                                            {
+                                                "name":  "Jugo de limón",
+                                                "quantity":  "1/2 taza"
+                                            },
+                                            {
+                                                "name":  "Salsa de tomate y mayonesa",
+                                                "quantity":  "4 cucharadas"
+                                            },
+                                            {
+                                                "name":  "Cilantro fresco picado",
+                                                "quantity":  "3 cucharadas"
+                                            }
+                                        ],
+                        "steps":  [
+                                      "Sumerge la cebolla roja en agua con sal durante 10 minutos para suavizar su sabor y escúrrela.",
+                                      "Mezcla los camarones con el jugo de limón, la cebolla y el cilantro.",
+                                      "Incorpora la salsa de tomate, la mayonesa y una pizca de pimienta hasta integrar bien.",
+                                      "Refrigera 15 minutos y sirve frío con galletas de soda."
+                                  ],
+                        "favorite":  false,
+                        "createdAt":  "2026-11-30T07:20:00.000Z",
+                        "author":  {
+                                       "name":  "Valeria Castro",
+                                       "bio":  "Fanática de los sabores del Caribe.",
+                                       "email":  "valeria.caribe@example.com"
+                                   }
+                    },
+                    {
+                        "id":  "4",
+                        "title":  "Brownies de chocolate melcochudos",
+                        "category":  "Postre",
+                        "difficulty":  "Media",
+                        "prepTime":  40,
+                        "servings":  9,
+                        "description":  "Cuadros intensos de chocolate semiamargo horneados con mantequilla derretida y cacao puro, logrando una corteza brillante y crujiente por fuera con un centro húmedo y denso.",
+                        "ingredients":  [
+                                            {
+                                                "name":  "Chocolate semiamargo",
+                                                "quantity":  "200 g"
+                                            },
+                                            {
+                                                "name":  "Mantequilla sin sal",
+                                                "quantity":  "150 g"
+                                            },
+                                            {
+                                                "name":  "Azúcar blanca y morena",
+                                                "quantity":  "200 g"
+                                            },
+                                            {
+                                                "name":  "Huevos",
+                                                "quantity":  "3 unidades"
+                                            },
+                                            {
+                                                "name":  "Harina de trigo y cacao en polvo",
+                                                "quantity":  "100 g"
+                                            }
+                                        ],
+                        "steps":  [
+                                      "Derrite el chocolate junto con la mantequilla a baño María y deja entibiar.",
+                                      "Bate los huevos con el azúcar hasta que la mezcla aclare y luego integra el chocolate derretido.",
+                                      "Tamiza la harina con el cacao e incorpora con movimientos envolventes sin sobrebatir.",
+                                      "Hornea en molde engrasado a 175 °C durante 25 minutos y deja enfriar antes de cortar."
+                                  ],
+                        "favorite":  true,
+                        "createdAt":  "2026-11-30T07:25:00.000Z",
+                        "author":  {
+                                       "name":  "Daniela Rojas",
+                                       "bio":  "Pastelera artesanal.",
+                                       "email":  "daniela.bake@example.com"
+                                   }
+                    },
+                    {
+                        "id":  "5",
+                        "title":  "Wrap de pollo y aguacate",
+                        "category":  "Cena",
+                        "difficulty":  "Fácil",
+                        "prepTime":  15,
+                        "servings":  2,
+                        "description":  "Tortilla de trigo rellena con tiras de pollo salteado, aguacate y vegetales.",
+                        "ingredients":  [
+                                            {
+                                                "name":  "Tortillas grandes de harina",
+                                                "quantity":  "2 unidades"
+                                            },
+                                            {
+                                                "name":  "Pechuga de pollo en tiras",
+                                                "quantity":  "250 g"
+                                            },
+                                            {
+                                                "name":  "Aguacate maduro en láminas",
+                                                "quantity":  "1 unidad"
+                                            },
+                                            {
+                                                "name":  "Espinaca fresca y tomate",
+                                                "quantity":  "1 taza"
+                                            },
+                                            {
+                                                "name":  "Yogur griego o aderezo ranch",
+                                                "quantity":  "2 cucharadas"
+                                            }
+                                        ],
+                        "steps":  [
+                                      "Saltea las tiras de pollo sazonadas con paprika, ajo en polvo y sal hasta dorar.",
+                                      "Calienta ligeramente las tortillas en un sartén para que sean flexibles.",
+                                      "Unta el aderezo en el centro, coloca la espinaca, el pollo, el tomate y el aguacate.",
+                                      "Enrolla doblando los bordes hacia adentro y parte por la mitad."
+                                  ],
+                        "favorite":  false,
+                        "createdAt":  "2026-11-30T07:30:00.000Z",
+                        "author":  {
+                                       "name":  "Sebastián Mora",
+                                       "bio":  "Cenas rápidas en menos de 20 minutos.",
+                                       "email":  "sebas.mora@example.com"
+                                   }
+                    },
+                    {
+                        "id":  "6",
+                        "title":  "Ramen casero de cerdo y huevo marinado",
+                        "category":  "Cena",
+                        "difficulty":  "Difícil",
+                        "prepTime":  90,
+                        "servings":  2,
+                        "description":  "Fideos japoneses sumergidos en un caldo aromático de pollo y soya con jengibre y ajo, coronados con panceta de cerdo dorada, cebolla china y huevo cocido de yema cremosa.",
+                        "ingredients":  [
+                                            {
+                                                "name":  "Fideos para ramen",
+                                                "quantity":  "200 g"
+                                            },
+                                            {
+                                                "name":  "Caldo de pollo concentrado",
+                                                "quantity":  "1 litro"
+                                            },
+                                            {
+                                                "name":  "Panceta de cerdo en láminas",
+                                                "quantity":  "250 g"
+                                            },
+                                            {
+                                                "name":  "Huevos",
+                                                "quantity":  "2 unidades"
+                                            },
+                                            {
+                                                "name":  "Salsa de soya, jengibre y ajo",
+                                                "quantity":  "Al gusto"
+                                            }
+                                        ],
+                        "steps":  [
+                                      "Hierve el caldo con rodajas de jengibre, ajo aplastado y salsa de soya durante 30 minutos.",
+                                      "Cocina los huevos exactamente 6 minutos y medio, pásalos a agua con hielo y pélalos.",
+                                      "Dora las láminas de panceta en un sartén hasta que queden caramelizadas.",
+                                      "Cocina los fideos aparte, sírvelos en un tazón hondo con el caldo caliente y decora con el cerdo y el huevo partido."
+                                  ],
+                        "favorite":  true,
+                        "createdAt":  "2026-11-30T07:35:00.000Z",
+                        "author":  {
+                                       "name":  "Kenji Takahashi",
+                                       "bio":  "Cocina asiática adaptada a ingredientes locales.",
+                                       "email":  "kenji.ramen@example.com"
+                                   }
+                    },
+                    {
+                        "id":  "7",
+                        "title":  "Pancakes esponjosos de avena y banano",
+                        "category":  "Desayuno",
+                        "difficulty":  "Fácil",
+                        "prepTime":  15,
+                        "servings":  2,
+                        "description":  "Tortitas saludables sin azúcar refinada endulzadas naturalmente con banano maduro.",
+                        "ingredients":  [
+                                            {
+                                                "name":  "Banano maduro",
+                                                "quantity":  "1 unidad"
+                                            },
+                                            {
+                                                "name":  "Hojuelas de avena",
+                                                "quantity":  "1 taza"
+                                            },
+                                            {
+                                                "name":  "Huevo",
+                                                "quantity":  "1 unidad"
+                                            },
+                                            {
+                                                "name":  "Leche o bebida vegetal",
+                                                "quantity":  "1/3 taza"
+                                            },
+                                            {
+                                                "name":  "Polvo para hornear y canela",
+                                                "quantity":  "1 cucharadita"
+                                            }
+                                        ],
+                        "steps":  [
+                                      "Licúa todos los ingredientes hasta obtener una mezcla homogénea y ligeramente espesa.",
+                                      "Engrasa un sartén antiadherente a fuego medio-bajo y vierte porciones pequeñas de masa.",
+                                      "Voltea cuando aparezcan burbujas en la superficie y dora 2 minutos por el otro lado.",
+                                      "Sirve con miel de abejas y rodajas de fruta fresca."
+                                  ],
+                        "favorite":  false,
+                        "createdAt":  "2026-11-30T07:40:00.000Z",
+                        "author":  {
+                                       "name":  "Laura Gómez",
+                                       "bio":  "Cocinera casera de Ibagué.",
+                                       "email":  "laura@example.com"
+                                   }
+                    },
+                    {
+                        "id":  "8",
+                        "title":  "Cheesecake frío de maracuyá",
+                        "category":  "Postre",
+                        "difficulty":  "Media",
+                        "prepTime":  40,
+                        "servings":  8,
+                        "description":  "Base crocante de galleta triturada con mantequilla, cubierta por una suave crema de queso y leche condensada, terminada con una reducción brillante y ácida de pulpa de maracuyá natural.",
+                        "ingredients":  [
+                                            {
+                                                "name":  "Galletas tipo María o digestivas",
+                                                "quantity":  "200 g"
+                                            },
+                                            {
+                                                "name":  "Mantequilla derretida",
+                                                "quantity":  "90 g"
+                                            },
+                                            {
+                                                "name":  "Queso crema",
+                                                "quantity":  "400 g"
+                                            },
+                                            {
+                                                "name":  "Crema de leche y leche condensada",
+                                                "quantity":  "200 g de cada una"
+                                            },
+                                            {
+                                                "name":  "Pulpa de maracuyá con semillas",
+                                                "quantity":  "1 taza"
+                                            }
+                                        ],
+                        "steps":  [
+                                      "Tritura las galletas, mézclalas con la mantequilla y compacta en el fondo de un molde desmontable.",
+                                      "Bate el queso crema con la leche condensada, la crema de leche y gelatina sin sabor hidratada.",
+                                      "Vierte sobre la base de galleta y refrigera durante al menos 4 horas hasta que cuaje.",
+                                      "Cocina la pulpa de maracuyá con dos cucharadas de azúcar por 5 minutos, deja enfriar y cubre el pastel."
+                                  ],
+                        "favorite":  true,
+                        "createdAt":  "2026-11-30T07:45:00.000Z",
+                        "author":  {
+                                       "name":  "Camila Vargas",
+                                       "bio":  "Repostería casera sin complicaciones.",
+                                       "email":  "camila.dulce@example.com"
+                                   }
+                    },
+                    {
+                        "id":  "9",
+                        "title":  "Agua de piña asada y hierbabuena",
+                        "category":  "Bebida",
+                        "difficulty":  "Fácil",
+                        "prepTime":  20,
+                        "servings":  4,
+                        "description":  "La piña dorada en sartén aporta un sabor tostado a esta bebida refrescante. La hierbabuena y unas gotas de limón equilibran el dulzor y la hacen ideal para servir con hielo.",
+                        "ingredients":  [
+                                            {
+                                                "name":  "Piña",
+                                                "quantity":  "350 g"
+                                            },
+                                            {
+                                                "name":  "Hierbabuena",
+                                                "quantity":  "6 hojas"
+                                            },
+                                            {
+                                                "name":  "Limón",
+                                                "quantity":  "1 unidad"
+                                            },
+                                            {
+                                                "name":  "Agua fría",
+                                                "quantity":  "750 ml"
+                                            }
+                                        ],
+                        "steps":  [
+                                      "Dora la piña en una sartén seca durante tres minutos por lado.",
+                                      "Licúa la piña con el agua fría y el jugo de limón.",
+                                      "Añade las hojas de hierbabuena ligeramente machacadas y sirve con hielo."
+                                  ],
+                        "favorite":  false,
+                        "createdAt":  "2026-11-27T15:00:00.000Z",
+                        "author":  {
+                                       "name":  "Inés Lozano",
+                                       "bio":  "Prepara bebidas con frutas de temporada.",
+                                       "email":  "ines.lozano@example.com"
+                                   }
+                    }
+                ]
+}
