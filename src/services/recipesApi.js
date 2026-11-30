@@ -31,3 +31,15 @@ export async function getRecentRecipes(signal) {
 export function getRecipe(id, signal) {
   return request(`/${encodeURIComponent(id)}`, 'No se pudo cargar la receta.', { signal })
 }
+
+function jsonOptions(method, recipe) {
+  return {
+    method,
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(recipe),
+  }
+}
+
+export function createRecipe(recipe) {
+  return request('', 'No se pudo publicar la receta.', jsonOptions('POST', recipe))
+}
