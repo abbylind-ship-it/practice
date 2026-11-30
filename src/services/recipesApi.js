@@ -1,0 +1,29 @@
+const API_URL = '/api/recipes'
+
+async function request(path, errorMessage, options) {
+  let response
+  try {
+    response = await fetch(`${API_URL}${path}`, options)
+  } catch (error) {
+    if (error.name === 'AbortError') throw error
+    throw new Error('No se pudo conectar con el recetario. Inténtalo de nuevo.')
+  }
+
+  if (!response.ok) {
+    const error = new Error(errorMessage)
+    error.status = response.status
+    throw error
+  }
+
+  if (options?.method === 'DELETE' || response.status === 204) return
+  return response.json()
+}
+
+export function getRecipes(signal) {
+  return request('', 'No se pudieron cargar las recetas.', { signal })
+}
+
+export async function getRecentRecipes(signal) {
+  const recipes = await request('?_sort=-createdAt', 'No se pudieron cargar las recetas recientes.', { signal })
+  return recipes.slice(0, 3)
+}

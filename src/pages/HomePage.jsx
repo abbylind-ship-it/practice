@@ -2,6 +2,7 @@ import { FiArrowUpRight, FiCompass, FiEdit3 } from 'react-icons/fi'
 import { Link } from 'react-router'
 import Card from '../components/Card.jsx'
 import Hero from '../components/Hero.jsx'
+import RecipeListing from '../components/RecipeListing.jsx'
 
 export default function HomePage() {
   return (
@@ -20,6 +21,13 @@ export default function HomePage() {
           <p className="mt-2 text-stone-700">Encuentra ideas para el desayuno, la cena o el próximo antojo dulce.</p>
           <Link to="/recipes" className="boton mt-3 px-0 text-[#435039] hover:underline">Ir al recetario <FiArrowUpRight aria-hidden="true" /></Link>
         </Card>
+      </section>
+      <section aria-labelledby="recientes">
+        <div className="mb-5 flex flex-wrap items-end justify-between gap-x-4">
+          <h2 id="recientes" className="text-4xl tracking-tight">Recetas recientes</h2>
+          <Link to="/recipes" className="boton px-0 text-[#8f3d23] hover:underline">Ver todas las recetas <FiArrowUpRight aria-hidden="true" /></Link>
+        </div>
+        <RecipeListing isHome />
       </section>
     </div>
   )
