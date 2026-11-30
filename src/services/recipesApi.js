@@ -6,7 +6,7 @@ async function request(path, errorMessage, options) {
     response = await fetch(`${API_URL}${path}`, options)
   } catch (error) {
     if (error.name === 'AbortError') throw error
-    throw new Error('No se pudo conectar con el recetario. Inténtalo de nuevo.')
+    throw new Error('No se pudo conectar con el recetario. Inténtalo de nuevo.', { cause: error })
   }
 
   if (!response.ok) {
@@ -42,4 +42,8 @@ function jsonOptions(method, recipe) {
 
 export function createRecipe(recipe) {
   return request('', 'No se pudo publicar la receta.', jsonOptions('POST', recipe))
+}
+
+export function updateRecipe(id, recipe) {
+  return request(`/${encodeURIComponent(id)}`, 'No se pudieron guardar los cambios.', jsonOptions('PUT', recipe))
 }

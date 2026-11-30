@@ -3,7 +3,7 @@ import { Link, useLoaderData } from 'react-router'
 
 export default function RecipePage() {
   const recipe = useLoaderData()
-  const { title, description, category, difficulty, prepTime, servings, ingredients, steps, author } = recipe
+  const { id, title, description, category, difficulty, prepTime, servings, ingredients, steps, author } = recipe
 
   return (
     <article className="space-y-7">
@@ -51,6 +51,9 @@ export default function RecipePage() {
         {author.bio && <p className="mt-1 text-stone-700">{author.bio}</p>}
         <a href={`mailto:${author.email}`} className="mt-1 inline-flex min-h-11 items-center font-medium text-[#8f3d23] underline">{author.email}</a>
       </section>
+      <div className="flex flex-col gap-3 sm:flex-row">
+        <Link to={`/edit-recipe/${encodeURIComponent(id)}`} className="boton boton-secundario">Editar receta</Link>
+      </div>
     </article>
   )
 }
