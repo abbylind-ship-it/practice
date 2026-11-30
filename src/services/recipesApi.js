@@ -47,3 +47,7 @@ export function createRecipe(recipe) {
 export function updateRecipe(id, recipe) {
   return request(`/${encodeURIComponent(id)}`, 'No se pudieron guardar los cambios.', jsonOptions('PUT', recipe))
 }
+
+export function deleteRecipe(id) {
+  return request(`/${encodeURIComponent(id)}`, 'No se pudo eliminar la receta.', { method: 'DELETE' })
+}

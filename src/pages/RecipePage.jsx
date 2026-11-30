@@ -1,9 +1,29 @@
-import { FiArrowLeft, FiClock, FiUsers } from 'react-icons/fi'
-import { Link, useLoaderData } from 'react-router'
+import { useState } from 'react'
+import { FiArrowLeft, FiClock, FiTrash2, FiUsers } from 'react-icons/fi'
+import { Link, useLoaderData, useNavigate } from 'react-router'
+import { toast } from 'react-toastify'
+import { deleteRecipe } from '../services/recipesApi.js'
 
 export default function RecipePage() {
   const recipe = useLoaderData()
+  const navigate = useNavigate()
+  const [deleting, setDeleting] = useState(false)
   const { id, title, description, category, difficulty, prepTime, servings, ingredients, steps, author } = recipe
+
+  async function removeRecipe() {
+    if (deleting || !window.confirm(`¿Quieres eliminar «${title}»?`)) return
+
+    setDeleting(true)
+    try {
+      await deleteRecipe(id)
+      toast.success('Receta eliminada.')
+      await navigate('/recipes', { replace: true })
+    } catch (error) {
+      toast.error(error.message)
+    } finally {
+      setDeleting(false)
+    }
+  }
 
   return (
     <article className="space-y-7">
@@ -53,6 +73,9 @@ export default function RecipePage() {
       </section>
       <div className="flex flex-col gap-3 sm:flex-row">
         <Link to={`/edit-recipe/${encodeURIComponent(id)}`} className="boton boton-secundario">Editar receta</Link>
+        <button type="button" disabled={deleting} onClick={removeRecipe} className="boton boton-secundario">
+          <FiTrash2 aria-hidden="true" /> {deleting ? 'Eliminando receta…' : 'Eliminar receta'}
+        </button>
       </div>
     </article>
   )
