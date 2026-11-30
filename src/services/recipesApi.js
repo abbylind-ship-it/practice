@@ -27,3 +27,7 @@ export async function getRecentRecipes(signal) {
   const recipes = await request('?_sort=-createdAt', 'No se pudieron cargar las recetas recientes.', { signal })
   return recipes.slice(0, 3)
 }
+
+export function getRecipe(id, signal) {
+  return request(`/${encodeURIComponent(id)}`, 'No se pudo cargar la receta.', { signal })
+}
