@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-crema: #faf7f0;
+  --color-terracota: #b45332;
+  --color-carbon: #292524;
+  --color-oliva: #78866b;
+  --color-borde: #e7e0d5;
+  --font-serif: Georgia, "Times New Roman", serif;
+  --font-sans: system-ui, sans-serif;
+}
+
+@layer base {
+  body { @apply m-0 bg-crema font-sans text-carbon; }
+  h1, h2, h3 { @apply font-serif; }
+  :focus-visible { @apply outline-2 outline-offset-4 outline-terracota; }
+  button:enabled { @apply cursor-pointer; }
+  button:disabled { @apply cursor-not-allowed opacity-60; }
+}
+
+@layer components {
+  .contenedor { @apply mx-auto w-full max-w-6xl px-4 sm:px-8; }
+  .boton { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-4 py-2 font-semibold transition-colors; }
+  .boton-primario { @apply bg-terracota text-white hover:bg-[#943f25]; }
+  .boton-secundario { @apply border border-terracota text-[#8f3d23] hover:bg-[#f6eae0]; }
+  .campo { @apply mt-1 block min-h-11 w-full min-w-0 rounded-lg border border-[#afa497] bg-white px-3 py-2 font-normal; }
+  .etiqueta { @apply inline-flex rounded-full bg-[#e8ede2] px-3 py-1 text-sm font-semibold text-[#394432]; }
+}
